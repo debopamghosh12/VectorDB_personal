@@ -1,0 +1,6 @@
+numpy
+pandas
+sentence-transformers
+streamlit
+plotly
+scikit-learn
