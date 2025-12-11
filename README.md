@@ -2,7 +2,7 @@
 
 > A high-performance, in-memory Vector Database and Search Engine built purely with **NumPy** and **Python**. No external vector stores (Pinecone/ChromaDB) were used.
 
-![Project Demo](https://via.placeholder.com/800x400?text=Place+Your+Streamlit+Screenshot+Here)
+![Project Demo](assets/image.png)
 *(Add your screenshot here)*
 
 ## 🚀 Key Features
